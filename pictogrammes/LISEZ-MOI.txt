@@ -1,6 +1,6 @@
-SÉRIE DE PICTOGRAMMES — DISCIPLINES
+SÉRIE D’ILLUSTRATIONS — DISCIPLINES
 
-21 illustrations PNG en 640 × 640 px, plus une planche de contact.
-Style commun : formes géométriques au trait, cadre arrondi, bleu nuit #17365D sur fond blanc.
-Les pictogrammes ont été dessinés pour cette série à partir de primitives graphiques ;
-aucun logo, aucune icône et aucune ressource graphique tierce n'ont été repris.
+21 illustrations PNG en 800 × 800 px, plus une planche de contact.
+Style éditorial : objets détaillés, traits fins, dégradés et ombres douces dans une même teinte bleu nuit.
+Les illustrations ont été dessinées pour cette série à partir de formes vectorielles originales ;
+aucun logo, aucune icône et aucune ressource graphique tierce n’ont été repris.
