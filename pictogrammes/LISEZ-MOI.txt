@@ -1,6 +1,6 @@
-SÉRIE D’ILLUSTRATIONS — DISCIPLINES
+SÉRIE D’ILLUSTRATIONS 3D — DISCIPLINES
 
-21 illustrations PNG en 800 × 800 px, plus une planche de contact.
-Style éditorial : objets détaillés, traits fins, dégradés et ombres douces dans une même teinte bleu nuit.
-Les illustrations ont été dessinées pour cette série à partir de formes vectorielles originales ;
-aucun logo, aucune icône et aucune ressource graphique tierce n’ont été repris.
+21 rendus 3D en niveaux de gris, plus une planche de contact.
+Style inspiré de la référence fournie : tuiles arrondies, objets réalistes, matériaux gris et ombres douces.
+Les scènes ont été créées localement avec Blender à partir de formes originales ;
+aucune image tierce n’a été copiée ou reprise dans les rendus.
