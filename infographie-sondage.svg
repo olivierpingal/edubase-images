@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1900" viewBox="0 0 1600 1900" role="img" aria-labelledby="title desc">
+  <title id="title">Le sondage, mode d’emploi</title>
+  <desc id="desc">Infographie expliquant qui commande un sondage, qui le réalise, sur quels sujets et selon quelle méthode.</desc>
+  <defs>
+    <style>
+      .title { font-family: Arial, Helvetica, sans-serif; font-size: 56px; font-weight: 700; fill: #ffffff; }
+      .subtitle { font-family: Arial, Helvetica, sans-serif; font-size: 27px; fill: #d9e8f5; }
+      .section { font-family: Arial, Helvetica, sans-serif; font-size: 30px; font-weight: 700; fill: #12355b; letter-spacing: 1px; }
+      .card-title { font-family: Arial, Helvetica, sans-serif; font-size: 24px; font-weight: 700; fill: #12355b; }
+      .badge { font-family: Arial, Helvetica, sans-serif; font-size: 24px; font-weight: 700; }
+      .body { font-family: Arial, Helvetica, sans-serif; font-size: 22px; fill: #425466; }
+      .small { font-family: Arial, Helvetica, sans-serif; font-size: 20px; fill: #425466; }
+      .chip { font-family: Arial, Helvetica, sans-serif; font-size: 24px; font-weight: 700; fill: #12355b; }
+      .step-title { font-family: Arial, Helvetica, sans-serif; font-size: 25px; font-weight: 700; fill: #12355b; }
+      .footer-title { font-family: Arial, Helvetica, sans-serif; font-size: 22px; font-weight: 700; fill: #8fe3dc; letter-spacing: 2px; }
+      .footer-main { font-family: Arial, Helvetica, sans-serif; font-size: 30px; font-weight: 700; fill: #ffffff; }
+      .footer-body { font-family: Arial, Helvetica, sans-serif; font-size: 23px; fill: #d9e8f5; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1900" fill="#f4f7fb"/>
+  <rect width="1600" height="250" fill="#12355b"/>
+  <rect y="250" width="1600" height="12" fill="#16a6a1"/>
+  <circle cx="1450" cy="70" r="120" fill="#1b466f"/>
+  <circle cx="1530" cy="210" r="80" fill="#16a6a1" opacity="0.25"/>
+  <text x="80" y="105" class="title">LE SONDAGE, MODE D’EMPLOI</text>
+  <text x="80" y="165" class="subtitle">Qui commande ? Qui réalise ? Sur quels sujets ? Comment ?</text>
+  <text x="80" y="215" class="subtitle">Une enquête par questionnaire auprès d’un échantillon représentatif.</text>
+
+  <text x="80" y="325" class="section">1 · QUI COMMANDE LES SONDAGES ?</text>
+
+  <g>
+    <rect x="80" y="360" width="270" height="270" rx="22" fill="#ffffff" stroke="#dce5ee" stroke-width="2"/>
+    <rect x="80" y="360" width="270" height="10" rx="5" fill="#2878b5"/>
+    <circle cx="125" cy="425" r="28" fill="#e7f2fa"/>
+    <text x="125" y="434" text-anchor="middle" class="badge" fill="#2878b5">M</text>
+    <text x="110" y="495" class="card-title">Médias</text>
+    <text x="110" y="540" class="body">Suivre l’actualité</text>
+    <text x="110" y="572" class="body">et les campagnes</text>
+  </g>
+
+  <g>
+    <rect x="372" y="360" width="270" height="270" rx="22" fill="#ffffff" stroke="#dce5ee" stroke-width="2"/>
+    <rect x="372" y="360" width="270" height="10" rx="5" fill="#7a5af8"/>
+    <circle cx="417" cy="425" r="28" fill="#f0edff"/>
+    <text x="417" y="434" text-anchor="middle" class="badge" fill="#7a5af8">P</text>
+    <text x="402" y="490" class="card-title">Partis &amp; candidats</text>
+    <text x="402" y="540" class="body">Connaître</text>
+    <text x="402" y="572" class="body">l’opinion</text>
+  </g>
+
+  <g>
+    <rect x="664" y="360" width="270" height="270" rx="22" fill="#ffffff" stroke="#dce5ee" stroke-width="2"/>
+    <rect x="664" y="360" width="270" height="10" rx="5" fill="#e58a2b"/>
+    <circle cx="709" cy="425" r="28" fill="#fff3e5"/>
+    <text x="709" y="434" text-anchor="middle" class="badge" fill="#e58a2b">E</text>
+    <text x="694" y="495" class="card-title">Entreprises</text>
+    <text x="694" y="540" class="body">Étudier les clients</text>
+    <text x="694" y="572" class="body">et les produits</text>
+  </g>
+
+  <g>
+    <rect x="956" y="360" width="270" height="270" rx="22" fill="#ffffff" stroke="#dce5ee" stroke-width="2"/>
+    <rect x="956" y="360" width="270" height="10" rx="5" fill="#d64f6a"/>
+    <circle cx="1001" cy="425" r="28" fill="#fbeaf0"/>
+    <text x="1001" y="434" text-anchor="middle" class="badge" fill="#d64f6a">I</text>
+    <text x="986" y="490" class="card-title">Institutions</text>
+    <text x="986" y="522" class="card-title">publiques</text>
+    <text x="986" y="572" class="body">Éclairer les décisions</text>
+  </g>
+
+  <g>
+    <rect x="1248" y="360" width="270" height="270" rx="22" fill="#ffffff" stroke="#dce5ee" stroke-width="2"/>
+    <rect x="1248" y="360" width="270" height="10" rx="5" fill="#16a6a1"/>
+    <circle cx="1293" cy="425" r="28" fill="#e5f7f5"/>
+    <text x="1293" y="434" text-anchor="middle" class="badge" fill="#16a6a1">R</text>
+    <text x="1278" y="495" class="card-title">Recherche</text>
+    <text x="1278" y="540" class="body">Produire des</text>
+    <text x="1278" y="572" class="body">données fiables</text>
+  </g>
+
+  <text x="80" y="715" class="section">2 · QUI LE RÉALISE ?</text>
+  <text x="820" y="715" class="section">3 · SUR QUELS SUJETS ?</text>
+
+  <rect x="80" y="750" width="700" height="290" rx="22" fill="#ffffff" stroke="#dce5ee" stroke-width="2"/>
+  <circle cx="125" cy="825" r="18" fill="#16a6a1"/>
+  <path d="M116 825 l7 7 13 -16" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="160" y="834" class="card-title">Instituts de sondage spécialisés</text>
+  <circle cx="125" cy="895" r="18" fill="#16a6a1"/>
+  <path d="M116 895 l7 7 13 -16" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="160" y="904" class="card-title">Cabinets d’études de marché</text>
+  <circle cx="125" cy="965" r="18" fill="#16a6a1"/>
+  <path d="M116 965 l7 7 13 -16" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="160" y="974" class="card-title">Rédactions et laboratoires</text>
+  <text x="160" y="1005" class="small">universitaires</text>
+
+  <rect x="820" y="750" width="700" height="290" rx="22" fill="#ffffff" stroke="#dce5ee" stroke-width="2"/>
+  <rect x="860" y="805" width="290" height="75" rx="18" fill="#e7f2fa"/>
+  <text x="1005" y="853" text-anchor="middle" class="chip">Politique</text>
+  <rect x="1190" y="805" width="290" height="75" rx="18" fill="#f0edff"/>
+  <text x="1335" y="853" text-anchor="middle" class="chip">Société</text>
+  <rect x="860" y="910" width="290" height="75" rx="18" fill="#fff3e5"/>
+  <text x="1005" y="958" text-anchor="middle" class="chip">Consommation</text>
+  <rect x="1190" y="910" width="290" height="75" rx="18" fill="#e5f7f5"/>
+  <text x="1335" y="958" text-anchor="middle" class="chip">Actualité</text>
+
+  <text x="80" y="1115" class="section">4 · LA MÉTHODE, EN 6 ÉTAPES</text>
+
+  <g>
+    <rect x="80" y="1150" width="460" height="220" rx="22" fill="#ffffff" stroke="#dce5ee" stroke-width="2"/>
+    <circle cx="135" cy="1210" r="30" fill="#2878b5"/>
+    <text x="135" y="1220" text-anchor="middle" class="badge" fill="#ffffff">1</text>
+    <text x="185" y="1218" class="step-title">Définir la cible</text>
+    <text x="115" y="1280" class="body">Population visée</text>
+    <text x="115" y="1315" class="small">ex. électeurs de 18 ans et +</text>
+  </g>
+
+  <g>
+    <rect x="570" y="1150" width="460" height="220" rx="22" fill="#ffffff" stroke="#dce5ee" stroke-width="2"/>
+    <circle cx="625" cy="1210" r="30" fill="#7a5af8"/>
+    <text x="625" y="1220" text-anchor="middle" class="badge" fill="#ffffff">2</text>
+    <text x="675" y="1218" class="step-title">Constituer l’échantillon</text>
+    <text x="605" y="1280" class="body">1 000 à 2 000 personnes</text>
+    <text x="605" y="1315" class="small">par quotas ou panel</text>
+  </g>
+
+  <g>
+    <rect x="1060" y="1150" width="460" height="220" rx="22" fill="#ffffff" stroke="#dce5ee" stroke-width="2"/>
+    <circle cx="1115" cy="1210" r="30" fill="#e58a2b"/>
+    <text x="1115" y="1220" text-anchor="middle" class="badge" fill="#ffffff">3</text>
+    <text x="1165" y="1218" class="step-title">Préparer le questionnaire</text>
+    <text x="1095" y="1280" class="body">Questions fermées</text>
+    <text x="1095" y="1315" class="small">formulation neutre</text>
+  </g>
+
+  <g>
+    <rect x="80" y="1400" width="460" height="220" rx="22" fill="#ffffff" stroke="#dce5ee" stroke-width="2"/>
+    <circle cx="135" cy="1460" r="30" fill="#d64f6a"/>
+    <text x="135" y="1470" text-anchor="middle" class="badge" fill="#ffffff">4</text>
+    <text x="185" y="1468" class="step-title">Collecter les réponses</text>
+    <text x="115" y="1530" class="body">En ligne, téléphone</text>
+    <text x="115" y="1565" class="small">ou face à face</text>
+  </g>
+
+  <g>
+    <rect x="570" y="1400" width="460" height="220" rx="22" fill="#ffffff" stroke="#dce5ee" stroke-width="2"/>
+    <circle cx="625" cy="1460" r="30" fill="#16a6a1"/>
+    <text x="625" y="1470" text-anchor="middle" class="badge" fill="#ffffff">5</text>
+    <text x="675" y="1468" class="step-title">Pondérer</text>
+    <text x="605" y="1530" class="body">Corriger les écarts</text>
+    <text x="605" y="1565" class="small">avec la population réelle</text>
+  </g>
+
+  <g>
+    <rect x="1060" y="1400" width="460" height="220" rx="22" fill="#ffffff" stroke="#dce5ee" stroke-width="2"/>
+    <circle cx="1115" cy="1460" r="30" fill="#12355b"/>
+    <text x="1115" y="1470" text-anchor="middle" class="badge" fill="#ffffff">6</text>
+    <text x="1165" y="1468" class="step-title">Analyser</text>
+    <text x="1095" y="1525" class="body">Interpréter les résultats</text>
+    <text x="1095" y="1560" class="small">avec une marge d’erreur</text>
+    <text x="1095" y="1592" class="small">ex. ± 3 points</text>
+  </g>
+
+  <rect x="80" y="1690" width="1440" height="150" rx="24" fill="#12355b"/>
+  <rect x="80" y="1690" width="14" height="150" rx="7" fill="#16a6a1"/>
+  <text x="125" y="1735" class="footer-title">À RETENIR</text>
+  <text x="125" y="1780" class="footer-main">Une photo à un instant T, pas une vérité absolue.</text>
+  <text x="125" y="1818" class="footer-body">Toujours vérifier la méthodologie, l’échantillon et la marge d’erreur.</text>
+</svg>
